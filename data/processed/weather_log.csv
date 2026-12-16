@@ -995,3 +995,9 @@ pulled_at_utc,city,temp_c,condition,description,wind_speed_ms,humidity_pct
 2026-12-16T01:45:19.517752+00:00,Frankfurt,9.49,Clouds,overcast clouds,4.12,88
 2026-12-16T01:45:19.646621+00:00,Rotterdam,10.37,Clouds,broken clouds,7.2,89
 2026-12-16T01:45:19.771770+00:00,Singapore,28.16,Rain,light rain,3.09,89
+2026-12-16T16:29:47.451874+00:00,Los Angeles,15.38,Clear,clear sky,3.6,46
+2026-12-16T16:29:47.501358+00:00,New York,3.8,Rain,moderate rain,10.8,87
+2026-12-16T16:29:47.548368+00:00,Chicago,-1.36,Clouds,scattered clouds,3.58,56
+2026-12-16T16:29:47.598414+00:00,Frankfurt,7.86,Clear,clear sky,2.57,86
+2026-12-16T16:29:47.651542+00:00,Rotterdam,9.66,Clouds,few clouds,8.9,82
+2026-12-16T16:29:47.697715+00:00,Singapore,27.16,Thunderstorm,thunderstorm with light rain,2.06,89
